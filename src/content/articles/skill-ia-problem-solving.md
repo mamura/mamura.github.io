@@ -10,7 +10,7 @@ tags:
   - Claude
   - Tomada de Decisão
   - Produtividade
-cover: "/images/articles/skill-ia-problem-solving.webp"
+cover: "/images/articles/skill-ia-problem-solving.png"
 draft: false
 featured: true
 ---
